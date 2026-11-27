@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="chassisTop" x1="95" y1="68" x2="305" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="chassisFront" x1="95" y1="175" x2="305" y2="225" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="16" fill="url(#bg2)"/>
+  <ellipse cx="200" cy="242" rx="122" ry="14" fill="#0F172A" fill-opacity="0.18"/>
+  <!-- Mini PC Isometric Top Deck -->
+  <rect x="92" y="74" width="216" height="122" rx="18" fill="url(#chassisTop)" stroke="#64748B" stroke-width="1.5"/>
+  <!-- Subtle brushed top vent ring -->
+  <circle cx="200" cy="135" r="36" fill="#0F172A" fill-opacity="0.28" stroke="#64748B" stroke-opacity="0.4" stroke-width="1.5"/>
+  <circle cx="200" cy="135" r="24" fill="none" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <!-- Front Bezel Depth -->
+  <path d="M92 174C92 184 100 192 110 192H290C300 192 308 184 308 174V208C308 220 298 230 286 230H114C102 230 92 220 92 208V174Z" fill="url(#chassisFront)" stroke="#334155" stroke-width="1.5"/>
+  <!-- Front I/O Ports -->
+  <rect x="122" y="205" width="16" height="6" rx="3" fill="#020617" stroke="#475569" stroke-width="1"/>
+  <rect x="148" y="205" width="16" height="6" rx="3" fill="#020617" stroke="#475569" stroke-width="1"/>
+  <rect x="174" y="203" width="22" height="10" rx="2" fill="#020617" stroke="#475569" stroke-width="1"/>
+  <rect x="178" y="206" width="14" height="3" fill="#2563EB"/>
+  <!-- Audio Jack -->
+  <circle cx="214" cy="208" r="4" fill="#020617" stroke="#475569" stroke-width="1"/>
+  <!-- Power Button with subtle LED ring -->
+  <circle cx="272" cy="208" r="7" fill="#334155" stroke="#64748B" stroke-width="1"/>
+  <circle cx="272" cy="208" r="2.5" fill="#3B82F6"/>
+  <!-- Rubber Feet -->
+  <rect x="116" y="230" width="22" height="5" rx="2" fill="#020617"/>
+  <rect x="262" y="230" width="22" height="5" rx="2" fill="#020617"/>
+</svg>

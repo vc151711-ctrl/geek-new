@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="mouseShell" x1="150" y1="45" x2="250" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="60%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="16" fill="url(#bg6)"/>
+  <ellipse cx="204" cy="248" rx="64" ry="11" fill="#0F172A" fill-opacity="0.18"/>
+  <!-- Ergonomic Mouse Body -->
+  <path d="M144 128C144 76 168 48 200 48C232 48 256 76 256 128V186C256 226 232 246 200 246C168 246 144 226 144 186V128Z" fill="url(#mouseShell)" stroke="#475569" stroke-width="2"/>
+  <!-- Left & Right Click Split -->
+  <path d="M146 126H254" stroke="#020617" stroke-width="2"/>
+  <path d="M200 48V126" stroke="#020617" stroke-width="2.5"/>
+  <!-- Scroll Wheel -->
+  <rect x="193" y="68" width="14" height="34" rx="7" fill="#0F172A" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="196" y1="76" x2="204" y2="76" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+  <line x1="196" y1="84" x2="204" y2="84" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+  <line x1="196" y1="92" x2="204" y2="92" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+  <!-- DPI Indicator -->
+  <circle cx="200" cy="114" r="2.5" fill="#3B82F6"/>
+  <!-- Side Thumb Buttons -->
+  <rect x="139" y="132" width="5" height="22" rx="2.5" fill="#3B82F6"/>
+  <rect x="139" y="160" width="5" height="22" rx="2.5" fill="#64748B"/>
+  <!-- Subtle Logo Crest -->
+  <path d="M190 198L200 188L210 198L200 208L190 198Z" stroke="#64748B" stroke-width="1.5"/>
+</svg>

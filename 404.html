@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Página no encontrada (404) — GeekNew</title>
+    <meta name="description" content="La página solicitada no existe en GeekNew." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      try {
+        var t = localStorage.getItem('geeknew_theme');
+        if (t !== 'light') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0d6efd">
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-link">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+            </svg>
+          </span>
+          <span>GeekNew</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Navegación principal">
+          <a href="index.html" class="nav-link">Inicio</a>
+          <a href="catalogo.html" class="nav-link">Catálogo</a>
+          <a href="catalogo.html?favoritos=1" class="nav-link">Favoritos</a>
+          <a href="contacto.html" class="nav-link">Contacto</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="catalogo.html?favoritos=1" class="icon-btn" aria-label="Ver favoritos" title="Favoritos">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+            </svg>
+            <span class="badge-count is-empty" data-fav-count>0</span>
+          </a>
+
+          <a href="carrito.html" class="icon-btn" aria-label="Ver carrito de compras" title="Carrito">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="8" cy="21" r="1" />
+              <circle cx="19" cy="21" r="1" />
+              <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+            </svg>
+            <span class="badge-count is-empty" data-cart-count>0</span>
+          </a>
+
+          <button type="button" id="theme-toggle" class="icon-btn" aria-label="Cambiar tema" title="Cambiar tema"></button>
+
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="icon-btn mobile-menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Abrir menú de navegación"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" x2="20" y1="12" y2="12" />
+              <line x1="4" x2="20" y1="6" y2="6" />
+              <line x1="4" x2="20" y1="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Menú móvil">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html" class="mobile-nav-link">Inicio</a></li>
+          <li><a href="catalogo.html" class="mobile-nav-link">Catálogo completo</a></li>
+          <li><a href="catalogo.html?favoritos=1" class="mobile-nav-link">Mis favoritos</a></li>
+          <li><a href="carrito.html" class="mobile-nav-link">Carrito</a></li>
+          <li><a href="contacto.html" class="mobile-nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content" class="container">
+      <section class="error-404" aria-labelledby="error-404-title">
+        <div class="error-404-code" aria-hidden="true">404</div>
+        <h1 id="error-404-title">Ruta no encontrada</h1>
+        <p style="max-width: 48ch;">
+          La dirección que intentaste abrir no existe o fue movida. Puedes regresar al inicio o explorar los productos disponibles en el catálogo.
+        </p>
+        <div class="error-404-actions">
+          <a href="index.html" class="btn btn-primary">Regresar al inicio</a>
+          <a href="catalogo.html" class="btn btn-secondary">Explorar catálogo</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom" style="margin-top: 0; border-top: none;">
+          <span>© 2026 GeekNew. Todos los derechos reservados.</span>
+          <span><a href="contacto.html" class="footer-link">¿Necesitas ayuda? Contáctanos</a></span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+  <script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js')
+      .then(reg => console.log('SW registrado:', reg.scope))
+      .catch(err => console.error('Error al registrar SW:', err));
+  });
+}
+</script>
+  </body>
+</html>

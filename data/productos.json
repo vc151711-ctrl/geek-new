@@ -1,0 +1,342 @@
+[
+  {
+    "id": "p1",
+    "nombre": "AeroBook Pro 14 OLED",
+    "descripcion": "Laptop ultraligera de aluminio anodizado negro mate con pantalla OLED 2.8K de 120 Hz, diseñada para ingeniería, diseño y productividad móvil.",
+    "precio": 26990.00,
+    "categoria": "Computación",
+    "imagen": "img/p1.jpg",
+    "stock": 12,
+    "destacado": true,
+    "caracteristicas": [
+      "Pantalla OLED 14.2 pulgadas 2880 x 1800 a 120 Hz",
+      "Procesador de 12 núcleos con arquitectura de bajo consumo",
+      "16 GB de memoria unificada LPDDR5X y SSD NVMe de 1 TB",
+      "Chasis unibody de aluminio CNC negro de 1.28 kg",
+      "Hasta 17 horas de autonomía con carga rápida USB-C 100 W"
+    ]
+  },
+  {
+    "id": "p2",
+    "nombre": "WorkStation Mini Core",
+    "descripcion": "Computadora de escritorio ultracompacta con arquitectura térmica silenciosa, conectividad Thunderbolt 4 y potencia de estación de trabajo.",
+    "precio": 18490.00,
+    "categoria": "Computación",
+    "imagen": "img/p2.jpg",
+    "stock": 7,
+    "destacado": false,
+    "caracteristicas": [
+      "Procesador de 16 núcleos y 24 hilos hasta 5.4 GHz",
+      "32 GB de memoria RAM DDR5 a 5600 MHz expandible",
+      "Almacenamiento PCIe 4.0 NVMe de 1 TB con ranura M.2 adicional",
+      "Doble puerto Thunderbolt 4, HDMI 2.1 y Ethernet 2.5 GbE",
+      "Sistema de refrigeración por cámara de vapor de bajo ruido"
+    ]
+  },
+  {
+    "id": "p3",
+    "nombre": "SoundPure Studio ANC",
+    "descripcion": "Audífonos inalámbricos circumaurales con cancelación activa de ruido adaptativa, transductores de 40 mm y audio de alta resolución.",
+    "precio": 5490.00,
+    "categoria": "Audio",
+    "imagen": "img/p3.jpg",
+    "stock": 18,
+    "destacado": true,
+    "caracteristicas": [
+      "Cancelación activa de ruido híbrida de hasta 44 dB",
+      "Drivers dinámicos de berilio de 40 mm certificados Hi-Res",
+      "Conectividad Bluetooth 5.4 multipunto con códec LDAC y USB-C",
+      "Autonomía de 45 horas con ANC activo y carga rápida",
+      "Almohadillas de espuma viscoelástica con recubrimiento transpirable"
+    ]
+  },
+  {
+    "id": "p4",
+    "nombre": "VoxCast Mic Pro USB-C",
+    "descripcion": "Micrófono dinámico de estudio con patrón polar cardioide e interfaz de audio de 24 bits integrada para pódcast, streaming y voz profesional.",
+    "precio": 3290.00,
+    "categoria": "Audio",
+    "imagen": "img/p4.jpg",
+    "stock": 9,
+    "destacado": false,
+    "caracteristicas": [
+      "Cápsula dinámica cardioide con rechazo de ruido ambiental",
+      "Conversor integrado de 24 bits / 96 kHz vía USB-C y salida XLR",
+      "Monitoreo de latencia cero con conector de 3.5 mm",
+      "Dial táctil multifunción para ganancia y mezcla directa",
+      "Incluye soporte de escritorio pesado y filtro antipop interno"
+    ]
+  },
+  {
+    "id": "p5",
+    "nombre": "KeyChronix TKL Mecánico",
+    "descripcion": "Teclado mecánico compacto formato 80% con chasis de aluminio CNC negro, keycaps PBT bicolor y conectividad inalámbrica tri-modo.",
+    "precio": 2990.00,
+    "categoria": "Periféricos",
+    "imagen": "img/p5.jpg",
+    "stock": 15,
+    "destacado": true,
+    "caracteristicas": [
+      "Chasis mecanizado en aluminio CNC con montaje gasket",
+      "Switches mecánicos táctiles intercambiables en caliente (hot-swap)",
+      "Teclas PBT de doble inyección en negro y morado oscuro",
+      "Conexión por cable USB-C trenzado, Bluetooth 5.1 y 2.4 GHz",
+      "Batería recargable de 4000 mAh con retroiluminación regulable"
+    ]
+  },
+  {
+    "id": "p6",
+    "nombre": "GlidePrecision Mouse 8K",
+    "descripcion": "Mouse inalámbrico ultraligero de 54 gramos con sensor óptico insignia de 26,000 DPI y tasa de sondeo nativa de hasta 8000 Hz.",
+    "precio": 2190.00,
+    "categoria": "Periféricos",
+    "imagen": "img/p6.jpg",
+    "stock": 4,
+    "destacado": false,
+    "caracteristicas": [
+      "Sensor óptico de precisión de 26,000 DPI y seguimiento 650 IPS",
+      "Switches ópticos de respuesta instantánea sin doble clic",
+      "Peso ultraligero de 54 g con acabado negro mate antideslizante",
+      "Deslizadores 100% PTFE de grado virgen de baja fricción",
+      "Hasta 85 horas de uso continuo y carga USB-C en 45 minutos"
+    ]
+  },
+  {
+    "id": "p7",
+    "nombre": "VisionEdge 27\" 4K IPS",
+    "descripcion": "Monitor profesional UHD 4K con panel IPS Black de alto contraste, calibración cromática de fábrica y estación de acoplamiento USB-C de 90 W.",
+    "precio": 10490.00,
+    "categoria": "Monitores y Almacenamiento",
+    "imagen": "img/p7.jpg",
+    "stock": 6,
+    "destacado": true,
+    "caracteristicas": [
+      "Panel IPS Black de 27 pulgadas con resolución 3840 x 2160",
+      "Cobertura de color 99% DCI-P3 y 100% sRGB con Delta E < 2",
+      "Puerto USB-C con entrega de energía de 90 W y hub de 4 puertos",
+      "Soporte ergonómico con ajuste de altura, inclinación y pivote",
+      "Filtro de luz azul por hardware con certificación TÜV"
+    ]
+  },
+  {
+    "id": "p8",
+    "nombre": "VaultDrive NVMe 2TB",
+    "descripcion": "Unidad SSD portátil de grado profesional en carcasa de aluminio disipador, velocidades de hasta 2,000 MB/s y resistencia IP65 contra polvo y agua.",
+    "precio": 3790.00,
+    "categoria": "Monitores y Almacenamiento",
+    "imagen": "img/p8.jpg",
+    "stock": 22,
+    "destacado": false,
+    "caracteristicas": [
+      "Capacidad de 2 TB con memoria flash NAND NVMe de alta resistencia",
+      "Velocidad secuencial de lectura y escritura de hasta 2,000 MB/s",
+      "Interfaz USB 3.2 Gen 2x2 con cable USB-C trenzado incluido",
+      "Cuerpo unibody de aluminio estriado para disipación térmica pasiva",
+      "Protección IP65 y cifrado por hardware AES de 256 bits"
+    ]
+  },
+  {
+    "id": "p9",
+    "nombre": "TitanCore Workstation X1",
+    "descripcion": "Estación de trabajo en torre de cristal templado ahumado con GPU dedicada de arquitectura avanzada, 64 GB DDR5 y almacenamiento NVMe Gen4.",
+    "precio": 36990.00,
+    "categoria": "Computación",
+    "imagen": "img/p9.jpg",
+    "stock": 5,
+    "destacado": true,
+    "caracteristicas": [
+      "Procesador de 24 núcleos hasta 5.8 GHz con refrigeración dual",
+      "Tarjeta gráfica dedicada con 16 GB GDDR6X para render 3D e IA",
+      "64 GB de memoria RAM DDR5 a 6000 MHz en doble canal",
+      "SSD PCIe 4.0 NVMe de 2 TB con lectura de 7,300 MB/s",
+      "Fuente modular 850 W 80+ Gold y flujo de aire optimizado"
+    ]
+  },
+  {
+    "id": "p10",
+    "nombre": "PulseBar Studio Monitors",
+    "descripcion": "Par de monitores de campo cercano activos con woofers de Kevlar tejido, respuesta plana de frecuencia y amplificación clase D de 120 W.",
+    "precio": 6790.00,
+    "categoria": "Audio",
+    "imagen": "img/p10.jpg",
+    "stock": 10,
+    "destacado": false,
+    "caracteristicas": [
+      "Par bi-amplificado de 120 W RMS totales con DSP integrado",
+      "Woofer de fibra de Kevlar de 5 pulgadas y tweeter de cúpula de seda",
+      "Entradas balanceadas TRS, RCA y receptor Bluetooth 5.3 aptX HD",
+      "Respuesta de frecuencia calibrada de 45 Hz a 24 kHz",
+      "Gabinete acústico de MDF de alta densidad en negro mate"
+    ]
+  },
+  {
+    "id": "p11",
+    "nombre": "TactileDeck Studio Hub",
+    "descripcion": "Controlador de escritorio programable con 15 teclas LCD personalizables para automatizar atajos, escenas de streaming, edición y desarrollo.",
+    "precio": 2890.00,
+    "categoria": "Periféricos",
+    "imagen": "img/p11.jpg",
+    "stock": 14,
+    "destacado": false,
+    "caracteristicas": [
+      "15 teclas táctiles con pantallas LCD independientes personalizables",
+      "Perfiles dinámicos automáticos según la aplicación activa",
+      "Integración directa con OBS, Premiere, VS Code y Spotify",
+      "Soporte inclinado antideslizante con ángulo de 45 grados",
+      "Conexión USB-C desmontable compatible con Windows y macOS"
+    ]
+  },
+  {
+    "id": "p12",
+    "nombre": "LuminaCam 4K Pro",
+    "descripcion": "Cámara web profesional 4K HDR con sensor de gran tamaño, óptica de cristal de 7 elementos y enfoque automático dual ultrarrápido.",
+    "precio": 3390.00,
+    "categoria": "Periféricos",
+    "imagen": "img/p12.jpg",
+    "stock": 11,
+    "destacado": false,
+    "caracteristicas": [
+      "Resolución 4K a 30 fps o 1080p a 60 fps con soporte HDR",
+      "Sensor CMOS de baja luminosidad con apertura f/1.8",
+      "Autoenfoque por detección de fase con seguimiento facial",
+      "Doble micrófono estéreo integrado con reducción de ruido",
+      "Montura metálica universal con rosca estándar de 1/4 de pulgada"
+    ]
+  },
+  {
+    "id": "p13",
+    "nombre": "UltraWide Curve 34\" QHD",
+    "descripcion": "Monitor curvo ultrapanorámico de 34 pulgadas WQHD a 144 Hz diseñado para multitarea intensiva, edición de línea de tiempo y simulación.",
+    "precio": 13990.00,
+    "categoria": "Monitores y Almacenamiento",
+    "imagen": "img/p13.jpg",
+    "stock": 8,
+    "destacado": true,
+    "caracteristicas": [
+      "Panel curvo 1500R de 34 pulgadas 3440 x 1440 (21:9)",
+      "Frecuencia de actualización de 144 Hz y respuesta de 1 ms",
+      "Conmutador KVM integrado y entrada USB-C con 65 W PD",
+      "Modos Picture-by-Picture y Picture-in-Picture para 2 equipos",
+      "Base metálica en V de perfil bajo y ajuste en altura"
+    ]
+  },
+  {
+    "id": "p14",
+    "nombre": "MeshPulse Wi-Fi 7 Pro",
+    "descripcion": "Router tri-banda Wi-Fi 7 de formato monolito vertical con puertos Ethernet 10G, latencia ultrabaja y cobertura inteligente hasta 280 m².",
+    "precio": 7690.00,
+    "categoria": "Redes y Conectividad",
+    "imagen": "img/p14.jpg",
+    "stock": 9,
+    "destacado": false,
+    "caracteristicas": [
+      "Estándar Wi-Fi 7 (802.11be) tri-banda de hasta 19 Gbps",
+      "Canales de 320 MHz y operación multi-enlace (MLO)",
+      "1 puerto WAN 10 GbE y 4 puertos LAN 2.5 GbE",
+      "Seguridad WPA3 empresarial y segmentación automática IoT",
+      "Diseño vertical pasivo sin ventiladores y consumo optimizado"
+    ]
+  },
+  {
+    "id": "p15",
+    "nombre": "DockStation Thunderbolt 5",
+    "descripcion": "Estación de acoplamiento profesional en aluminio negro con 12 puertos de expansión, soporte para doble monitor 6K y entrega de energía de 140 W.",
+    "precio": 5490.00,
+    "categoria": "Redes y Conectividad",
+    "imagen": "img/p15.jpg",
+    "stock": 13,
+    "destacado": false,
+    "caracteristicas": [
+      "Ancho de banda bidireccional de hasta 80 Gbps (120 Gbps vídeo)",
+      "3 puertos Thunderbolt 5 downstream y 4 puertos USB-A 10 Gbps",
+      "Puerto Ethernet 2.5 GbE, lector SD UHS-II y combo audio 3.5 mm",
+      "Carga continua para laptop de hasta 140 W con un solo cable",
+      "Chasis mecanizado en aluminio anodizado con disipación pasiva"
+    ]
+  },
+  {
+    "id": "p16",
+    "nombre": "PadControl Deskmat Pro",
+    "descripcion": "Tapete de escritorio extendido XL en microfibra de tejido híbrido negro con costuras perimetrales reforzadas en morado oscuro y base antideslizante.",
+    "precio": 790.00,
+    "categoria": "Periféricos",
+    "imagen": "img/p16.jpg",
+    "stock": 25,
+    "destacado": false,
+    "caracteristicas": [
+      "Dimensiones amplias de 900 x 400 x 4 mm para teclado y mouse",
+      "Superficie de microtejido equilibrado de baja resistencia al deslizamiento",
+      "Bordes cosidos al ras para evitar desgaste y molestias en la muñeca",
+      "Recubrimiento hidrofóbico resistente a salpicaduras accidentales",
+      "Base de caucho natural de alta densidad con agarre firme"
+    ]
+  },
+  {
+    "id": "p17",
+    "nombre": "VoltGuard UPS 1500VA",
+    "descripcion": "No-break interactivo de onda senoidal pura de 1500 VA / 900 W con pantalla OLED de diagnóstico para proteger estaciones de trabajo y monitores.",
+    "precio": 4290.00,
+    "categoria": "Energía y Respaldo",
+    "imagen": "img/p17.jpg",
+    "stock": 7,
+    "destacado": false,
+    "caracteristicas": [
+      "Capacidad de 1500 VA / 900 W con regulación automática AVR",
+      "8 contactos con supresión de picos y 4 con respaldo de batería",
+      "Pantalla OLED frontal con lectura en tiempo real de carga y voltaje",
+      "Puertos frontales USB-C y USB-A para carga de dispositivos móviles",
+      "Tiempo de transferencia menor a 4 ms para equipos sensibles"
+    ]
+  },
+  {
+    "id": "p18",
+    "nombre": "GaNCharge 140W Multiport",
+    "descripcion": "Cargador rápido de tecnología Nitruro de Galio (GaN) de 140 W con 3 puertos USB-C PD 3.1 y 1 puerto USB-A, incluye cable trenzado de 2 metros.",
+    "precio": 1690.00,
+    "categoria": "Energía y Respaldo",
+    "imagen": "img/p18.jpg",
+    "stock": 19,
+    "destacado": false,
+    "caracteristicas": [
+      "Potencia máxima de 140 W en un solo puerto USB-C Power Delivery 3.1",
+      "Distribución inteligente de energía entre 4 dispositivos simultáneos",
+      "Arquitectura GaN compacta de alta eficiencia térmica",
+      "Protección multicapa contra sobrevoltaje y cortocircuito",
+      "Incluye cable USB-C a USB-C trenzado de 240 W de 2 m"
+    ]
+  },
+  {
+    "id": "p19",
+    "nombre": "CineSound DAC Amp",
+    "descripcion": "Convertidor digital-analógico y amplificador de audífonos balanceado de grado audiófilo con chasis de aluminio negro y perilla de volumen de precisión.",
+    "precio": 4890.00,
+    "categoria": "Audio",
+    "imagen": "img/p19.jpg",
+    "stock": 6,
+    "destacado": false,
+    "caracteristicas": [
+      "Chip DAC dual de 32 bits / 768 kHz con soporte DSD512 nativo",
+      "Salidas balanceadas XLR de 4 pines, 4.4 mm Pentaconn y 6.35 mm",
+      "Potencia de salida de hasta 3,200 mW a 32 ohmios",
+      "Selector físico de ganancia en 3 niveles para IEMs o planares",
+      "Entradas USB-C, óptica Toslink y coaxial digital"
+    ]
+  },
+  {
+    "id": "p20",
+    "nombre": "SlateTab Pro 12.6 OLED",
+    "descripcion": "Tableta profesional ultradelgada de 12.6 pulgadas con panel OLED de 120 Hz, 256 GB de almacenamiento y stylus magnético de baja latencia incluido.",
+    "precio": 16490.00,
+    "categoria": "Computación",
+    "imagen": "img/p20.jpg",
+    "stock": 9,
+    "destacado": false,
+    "caracteristicas": [
+      "Pantalla AMOLED 12.6 pulgadas 2560 x 1600 a 120 Hz HDR10+",
+      "Procesador octa-core de 4 nm con 12 GB de RAM y 256 GB UFS 4.0",
+      "Incluye lápiz óptico magnético con 4,096 niveles de presión",
+      "Cuerpo unibody metálico de 5.8 mm de grosor y 565 g de peso",
+      "Batería de 10,090 mAh y puerto USB-C 3.2 con salida DisplayPort"
+    ]
+  }
+]

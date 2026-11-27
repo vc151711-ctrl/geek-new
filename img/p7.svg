@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="bg7" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="panel7" x1="68" y1="46" x2="332" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="50%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="16" fill="url(#bg7)"/>
+  <ellipse cx="200" cy="252" rx="95" ry="10" fill="#0F172A" fill-opacity="0.18"/>
+  <!-- Stand Base & Neck -->
+  <path d="M188 198H212L218 244H182L188 198Z" fill="#64748B"/>
+  <rect x="138" y="242" width="124" height="8" rx="4" fill="#475569"/>
+  <!-- Ultra-thin Monitor Bezel -->
+  <rect x="58" y="40" width="284" height="162" rx="8" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+  <!-- 4K Display Canvas -->
+  <rect x="65" y="47" width="270" height="144" rx="4" fill="url(#panel7)"/>
+  <!-- Color Calibration Swatch Grid Graphic -->
+  <rect x="82" y="64" width="144" height="110" rx="4" fill="#0F172A" fill-opacity="0.45" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <rect x="94" y="76" width="34" height="34" rx="3" fill="#3B82F6"/>
+  <rect x="136" y="76" width="34" height="34" rx="3" fill="#0EA5E9"/>
+  <rect x="178" y="76" width="34" height="34" rx="3" fill="#10B981"/>
+  <rect x="94" y="120" width="118" height="8" rx="4" fill="#E2E8F0" fill-opacity="0.75"/>
+  <rect x="94" y="136" width="84" height="6" rx="3" fill="#94A3B8" fill-opacity="0.6"/>
+  <!-- Right Inspector Graphic -->
+  <rect x="238" y="64" width="80" height="110" rx="4" fill="#0F172A" fill-opacity="0.45" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <circle cx="278" cy="104" r="22" stroke="#38BDF8" stroke-width="5" stroke-dasharray="100 40"/>
+  <rect x="252" y="144" width="52" height="6" rx="3" fill="#F8FAFC" fill-opacity="0.8"/>
+  <!-- Chin Logo Mark -->
+  <rect x="192" y="195" width="16" height="2" rx="1" fill="#64748B"/>
+</svg>

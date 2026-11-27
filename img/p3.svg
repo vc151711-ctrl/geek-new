@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="cup3" x1="110" y1="130" x2="180" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="band3" x1="120" y1="36" x2="280" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="50%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="16" fill="url(#bg3)"/>
+  <ellipse cx="200" cy="252" rx="88" ry="10" fill="#0F172A" fill-opacity="0.16"/>
+  <!-- Outer Headband -->
+  <path d="M116 168V130C116 78 153 42 200 42C247 42 284 78 284 130V168" stroke="url(#band3)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M122 126C124 80 157 48 200 48C243 48 276 80 278 126" stroke="#94A3B8" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round"/>
+  <!-- Metal Yoke Arms -->
+  <rect x="111" y="138" width="10" height="38" rx="5" fill="#94A3B8"/>
+  <rect x="279" y="138" width="10" height="38" rx="5" fill="#94A3B8"/>
+  <!-- Left Ear Cushion & Cup -->
+  <rect x="132" y="148" width="22" height="84" rx="11" fill="#1E293B"/>
+  <rect x="102" y="144" width="38" height="92" rx="19" fill="url(#cup3)" stroke="#475569" stroke-width="2"/>
+  <circle cx="121" cy="190" r="10" fill="#0F172A" stroke="#3B82F6" stroke-width="1.5"/>
+  <!-- Right Ear Cushion & Cup -->
+  <rect x="246" y="148" width="22" height="84" rx="11" fill="#1E293B"/>
+  <rect x="260" y="144" width="38" height="92" rx="19" fill="url(#cup3)" stroke="#475569" stroke-width="2"/>
+  <circle cx="279" cy="190" r="10" fill="#0F172A" stroke="#3B82F6" stroke-width="1.5"/>
+  <!-- Subtle sound wave accent -->
+  <path d="M174 190C180 178 184 202 190 190C196 178 200 202 206 190C212 178 216 202 222 190" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
